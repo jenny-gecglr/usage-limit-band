@@ -8,7 +8,7 @@
 
 ![The band: context, 5 hour and weekly usage with bars and countdowns](images/band.png)
 
-A screenshot of the band in the Claude desktop app, with a sample 5 hour value.
+A screenshot of the band above the prompt box in the Claude desktop app, with a sample 5 hour value.
 
 `usage-limit-band` is a small Claude Code mod that keeps one line above the prompt box.
 
