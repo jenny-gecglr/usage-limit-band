@@ -1,0 +1,6 @@
+{
+  "name": "usage-limit-band",
+  "version": "1.0.0",
+  "description": "A fixed band above the prompt: context window, 5 hour limit and weekly limit, with bars and reset countdowns.",
+  "types": "./types/index.d.ts"
+}
