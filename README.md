@@ -4,6 +4,8 @@
 
 **See how full your context is, and how close you are to your 5 hour and weekly limits, without typing a command.**
 
+*Claude Code mod (plugin)*
+
 ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Claude Code mod](https://img.shields.io/badge/Claude%20Code-mod-6b5b95) ![Version](https://img.shields.io/badge/version-1.0.0-blue)
 
 ![The band: context, 5 hour and weekly usage with bars and countdowns](images/band.png)
