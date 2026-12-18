@@ -16,7 +16,7 @@ A screenshot of the band above the prompt box in the Claude desktop app, with a 
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Claude Code mod](https://img.shields.io/badge/Claude%20Code-mod-6b5b95) ![Version](https://img.shields.io/badge/version-1.0.0-blue)
 
-## Install
+## Install and try it
 
 In a terminal session, at the prompt:
 
