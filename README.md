@@ -1,18 +1,42 @@
-![Usage Limit Band](assets/banner.jpg)
-
 # usage-limit-band
+
+<img src="assets/banner.jpg" alt="Usage Limit Band" width="770">
 
 **See how full your context is, and how close you are to your 5 hour and weekly limits, without typing a command.**
 
 *Claude Code mod (plugin)*
 
-![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Claude Code mod](https://img.shields.io/badge/Claude%20Code-mod-6b5b95) ![Version](https://img.shields.io/badge/version-1.0.0-blue)
+`usage-limit-band` is a small Claude Code mod that keeps one line above the prompt box: context, 5 hour limit and weekly limit, each with a bar, a percentage and the time until it resets.
 
 ![The band: context, 5 hour and weekly usage with bars and countdowns](images/band.png)
 
 A screenshot of the band above the prompt box in the Claude desktop app, with a sample 5 hour value.
 
-`usage-limit-band` is a small Claude Code mod that keeps one line above the prompt box.
+**Needs:** Claude Code with mod support. A subscription plan for the two limit gauges; without reported limits the band shows context only.
+
+![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Claude Code mod](https://img.shields.io/badge/Claude%20Code-mod-6b5b95) ![Version](https://img.shields.io/badge/version-1.0.0-blue)
+
+## Install
+
+In a terminal session, at the prompt:
+
+```
+/plugin install usage-limit-band --marketplace jenny-gecglr/usage-limit-band
+```
+
+Answer `y` to add the marketplace, then choose a scope. From a shell:
+
+```
+claude plugin install usage-limit-band --marketplace jenny-gecglr/usage-limit-band
+```
+
+In the Claude desktop app, where `/plugin` does not run: click **+** next to the prompt box, then **Plugins**, add the marketplace `jenny-gecglr/usage-limit-band`, then add the plugin. A mod installed from a terminal at the user scope also loads in local desktop sessions.
+
+To remove it:
+
+```
+claude plugin uninstall usage-limit-band@usage-limit-band
+```
 
 ## What's new in v1.0.0
 
@@ -55,28 +79,6 @@ flowchart LR
 | Claude Code with mod support | `claude --version` (built with 2.1.332) | [Install or update Claude Code](https://code.claude.com/docs/en/setup) |
 | Git | `git --version` | [git-scm.com](https://git-scm.com) |
 | A subscription plan, for the two limit gauges | `/usage` lists your limits | Without reported limits the band shows context only |
-
-## Install
-
-In a terminal session, at the prompt:
-
-```
-/plugin install usage-limit-band --marketplace jenny-gecglr/usage-limit-band
-```
-
-Answer `y` to add the marketplace, then choose a scope. From a shell:
-
-```
-claude plugin install usage-limit-band --marketplace jenny-gecglr/usage-limit-band
-```
-
-In the Claude desktop app, where `/plugin` does not run: click **+** next to the prompt box, then **Plugins**, add the marketplace `jenny-gecglr/usage-limit-band`, then add the plugin. A mod installed from a terminal at the user scope also loads in local desktop sessions.
-
-To remove it:
-
-```
-claude plugin uninstall usage-limit-band@usage-limit-band
-```
 
 ## Settings
 
